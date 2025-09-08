@@ -250,6 +250,3 @@ Key queries for system functionality:
 - Add a stored procedure for fare calculation based on flight class.
 - Implement a query to rank customers by points.
 - Add a user interface (e.g., using Python or Java) to interact with the database.
-
-## License
-This project is for educational purposes and licensed under the MIT License.
