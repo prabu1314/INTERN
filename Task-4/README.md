@@ -1,5 +1,4 @@
-# Let's create the README.md file for Task 4
-readme_content = """# 🏏 IPL Cricket Database – Task 4: Aggregate Functions & Grouping
+# 🏏 IPL Cricket Database – Task 4: Aggregate Functions & Grouping
 
 ## 📌 Overview
 This is **Task 4** of the IPL Cricket Database project, focusing on **aggregate functions** and **grouping** to summarize and analyze match data.  
